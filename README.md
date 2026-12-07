@@ -23,6 +23,5 @@ A few open-source projects I created or regularly contribute to:
 - <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" width="14" height="14" /> [Setup Biome](https://github.com/biomejs/setup-biome) - GitHub Action for setting up Biome.
 - <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" width="14" height="14" /> [Setup Exoscale](https://github.com/nhedger/setup-exoscale) - GitHub Action for setting up the Exoscale CLI.
 - <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" width="14" height="14" /> [Setup Promtool](https://github.com/nhedger/setup-promtool) - GitHub Action for setting up Promtool.
-- <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" width="14" height="14" /> [Laravel Cloud Deploy](https://github.com/nhedger/laravel-cloud-deploy) - GitHub Action for triggering deployments on Laravel Cloud.
 - <img src="https://cdn.simpleicons.org/githubactions/2088FF" alt="GitHub Actions" width="14" height="14" /> [Compute Checksums](https://github.com/nhedger/compute-checksums) - GitHub Action to compute checksums for matching files.
 
